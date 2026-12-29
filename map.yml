@@ -1,0 +1,5 @@
+map_name: The_World_at_War
+games:
+- {game_name: The World At War 1939, file_name: The_World_At_War_1939.xml}
+- {game_name: The World At War 1941, file_name: The_World_At_War_1941.xml}
+version: 0
